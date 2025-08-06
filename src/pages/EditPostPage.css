@@ -1,0 +1,60 @@
+/* Organize EditPostPage form fields vertically */
+.edit-post-container {
+  max-width: 600px;
+  margin: 2.5rem auto;
+  background: #fff8fa;
+  border-radius: 1.2rem;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.09);
+  padding: 2rem 2rem 1.5rem 2rem;
+}
+.post-form-section {
+  margin-bottom: 1.5rem;
+}
+.post-form-title-section label,
+.post-form-description-section label,
+.post-form-image-section label {
+  font-weight: bold;
+  color: #7c3aed;
+  margin-bottom: 0.3em;
+  display: block;
+}
+.post-form-title {
+  width: 100%;
+  padding: 0.5em;
+  font-size: 1.1em;
+  border-radius: 8px;
+  border: 1px solid #a5b4fc;
+  background: #fdf6fd;
+}
+.post-form-description {
+  width: 100%;
+  padding: 0.7em;
+  font-size: 1.1em;
+  border-radius: 8px;
+  border: 1px solid #a5b4fc;
+  background: #fdf6fd;
+  min-height: 180px;
+  resize: vertical;
+}
+.post-form-image-url {
+  width: 100%;
+  padding: 0.5em;
+  font-size: 1em;
+  border-radius: 8px;
+  border: 1px solid #a5b4fc;
+  background: #fdf6fd;
+}
+/* EditPostPage styles */
+.edit-post-container {
+  max-width: 600px;
+  margin: 2.5rem auto;
+  background: #fff8fa;
+  border-radius: 1.2rem;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.09);
+  padding: 2rem 2rem 1.5rem 2rem;
+}
+.edit-post-header {
+  text-align: center;
+  color: #a78bfa;
+  margin-bottom: 1.5rem;
+}

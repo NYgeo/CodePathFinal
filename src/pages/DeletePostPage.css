@@ -1,0 +1,33 @@
+/* DeletePostPage styles */
+.delete-post-container {
+  max-width: 500px;
+  margin: 3rem auto;
+  background: #fff8fa;
+  border-radius: 1.2rem;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.09);
+  padding: 2rem;
+  text-align: center;
+}
+.delete-post-header {
+  color: #f87171;
+  margin-bottom: 1.5rem;
+}
+.delete-btn {
+  margin-right: 1em;
+  background: #f87171;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5em 1.5em;
+  font-weight: bold;
+  cursor: pointer;
+}
+.cancel-btn {
+  background: #a5b4fc;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5em 1.5em;
+  font-weight: bold;
+  cursor: pointer;
+}

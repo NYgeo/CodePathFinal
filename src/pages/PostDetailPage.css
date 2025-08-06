@@ -1,0 +1,127 @@
+.post-detail-page-card {
+  background: #f3e8ff;
+  border-radius: 1.2rem;
+  box-shadow: 0 2px 12px #e0e7ff33;
+  padding: 2.5rem 2rem 2rem 2rem;
+  max-width: 600px;
+  margin: 2.5rem auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+.post-detail-title {
+  font-weight: bold;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #a78bfa;
+  text-align: center;
+}
+.post-detail-description {
+  font-size: 1.13rem;
+  line-height: 1.7;
+  color: #4a3b5c;
+  margin-bottom: 1.5rem;
+  text-align: left;
+  width: 100%;
+}
+.post-detail-page-image {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 1rem;
+  display: block;
+  margin: 1.5rem auto;
+  box-shadow: 0 2px 8px #e0e7ff33;
+}
+.post-detail-upvotes {
+  font-size: 1.05rem;
+  color: #a88fc7;
+  margin-top: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1em;
+}
+.post-detail-upvote-btn {
+  background: #a5b4fc;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 0.5em 1.2em;
+  font-size: 1em;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.post-detail-upvote-btn:hover {
+  background: #fbcfe8;
+  color: #7c3aed;
+}
+.post-detail-title {
+  font-weight: bold;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #a78bfa;
+  text-align: center;
+}
+.post-detail-description {
+  font-size: 1.13rem;
+  line-height: 1.7;
+  color: #4a3b5c;
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+.post-detail-upvotes {
+  font-size: 1.05rem;
+  color: #a88fc7;
+  margin-top: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+/* Stack time, upvotes, description vertically */
+.post-detail-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  margin: 1.5rem 0;
+}
+.post-detail-time {
+  font-size: 1rem;
+  color: #7c3aed;
+}
+.post-detail-upvotes {
+  font-size: 1.05rem;
+  color: #a88fc7;
+  display: flex;
+  align-items: center;
+}
+.post-detail-description {
+  font-size: 1.13rem;
+  line-height: 1.7;
+  color: #4a3b5c;
+}
+/* Limit post image size */
+.post-detail-page-image {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 1rem;
+  display: block;
+  margin: 1.5rem auto;
+}
+/* PostDetailPage styles */
+.post-detail-page-container {
+  max-width: 600px;
+  margin: 2.5rem auto;
+  background: #fff8fa;
+  border-radius: 1.2rem;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.09);
+  padding: 2rem 2rem 1.5rem 2rem;
+}
+.post-detail-page-header {
+  text-align: center;
+  color: #a78bfa;
+  margin-bottom: 1.5rem;
+}
